@@ -1,0 +1,9 @@
+.permissions_list {
+    padding: 10px ;
+}
+
+.permissions_list li {
+    padding: 0px ;
+    padding-left: 20px ;
+    list-style-type: none ;
+}
