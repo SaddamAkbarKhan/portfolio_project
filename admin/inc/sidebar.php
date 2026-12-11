@@ -69,7 +69,7 @@
                     pr.role_id in (".$_SESSION['role_ids'].")
                     and p.show_in_menu = 1
                     and r.is_default = 1
-                    order by m.id asc";
+                    order by m.menu_order asc";
 
                     // echo $menu_sql;
                     $m_stm = $con->prepare($menu_sql);
