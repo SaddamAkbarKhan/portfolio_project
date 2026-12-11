@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $password = "";
-$db = "rbums";
+$db = "portfolio_project";
 
 try {
     //code...
